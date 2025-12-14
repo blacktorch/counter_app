@@ -32,7 +32,7 @@ class MyApp extends StatelessWidget {
           seedColor: const Color.fromARGB(255, 183, 58, 135),
         ),
       ),
-      home: const MyHomePage(title: 'Hello', name: "Ivan"),
+      home: const MyHomePage(title: 'Hello', name: "Aishat"),
     );
   }
 }
